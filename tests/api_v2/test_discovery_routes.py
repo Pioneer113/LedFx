@@ -17,6 +17,7 @@ from ledfx import (
     openrgb_discovery,
 )
 from ledfx.mdns_manager import ZeroConfRunner
+from ledfx.mqtt_discovery import BROKER_SERVICE, HOME_ASSISTANT_SERVICE
 from ledfx.sendspin import discovery as sendspin_discovery
 from ledfx.utils import WLED
 from tests.api_v2.virtuals_client import core_of
@@ -295,6 +296,38 @@ async def test_no_search_for_sendspin_servers_without_sendspin(
 ) -> None:
     monkeypatch.setattr("ledfx.sendspin.SENDSPIN_AVAILABLE", False)
     assert (await v2_client.post(DISCOVER_SENDSPIN)).status == 503
+
+
+async def test_it_lists_mqtt_brokers_and_home_assistant(
+    v2_client: Client, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setattr("ledfx.api.v2.routes.discovery.MQTT_SEARCH_S", 0.1)
+    address = IPv4Address("127.0.0.2")
+    FakeMdns(
+        Advertised(f"nas.{BROKER_SERVICE}", "nas.test.", address, port=1883),
+        Advertised(
+            f"Home.{HOME_ASSISTANT_SERVICE}",
+            "home.test.",
+            address,
+            properties={"internal_url": "http://127.0.0.2:8123"},
+        ),
+    ).install(monkeypatch, mdns_manager)
+    started = await start(v2_client, "/api/v2/discovery/mqtt")
+    joined = await start(v2_client, "/api/v2/discovery/mqtt")
+    assert joined["id"] == started["id"]
+    job = await when_ended(v2_client, started)
+    assert (job["kind"], job["status"]) == ("discover-mqtt", "succeeded")
+    result = job["result"]
+    assert isinstance(result, list)
+    assert sorted(result, key=lambda one: one["found"]) == [
+        {"found": "broker", "name": "nas", "address": "127.0.0.2", "port": 1883},
+        {
+            "found": "home_assistant",
+            "name": "Home",
+            "address": "127.0.0.2",
+            "url": "http://127.0.0.2:8123",
+        },
+    ]
 
 
 async def test_one_openrgb_server_is_asked_once_at_a_time(
