@@ -33,6 +33,7 @@ def _shown(ledfx: "LedFxCore", virtual: "VirtualObject") -> Virtual:
     preset = ledfx.presets.matching_running_effect(VirtualIdStr(virtual.id))
     return Virtual.of(
         virtual,
+        ledfx.effects,
         matching_preset_id=preset.id if preset else None,
         dmx_mapped=virtual.id in mapped_virtuals,
     )
