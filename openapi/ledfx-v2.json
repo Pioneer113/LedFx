@@ -14506,7 +14506,7 @@
         "title": "EffectConfig_metro",
         "type": "object"
       },
-      "EffectConfig_multiBar": {
+      "EffectConfig_multi_bar": {
         "properties": {
           "advanced": {
             "anyOf": [
@@ -14624,7 +14624,7 @@
             "type": "string"
           }
         },
-        "title": "EffectConfig_multiBar",
+        "title": "EffectConfig_multi_bar",
         "type": "object"
       },
       "EffectConfig_noise2d": {
@@ -15076,7 +15076,7 @@
         "title": "EffectConfig_number",
         "type": "object"
       },
-      "EffectConfig_pitchSpectrum": {
+      "EffectConfig_pitch_spectrum": {
         "properties": {
           "advanced": {
             "anyOf": [
@@ -15181,7 +15181,7 @@
             "type": "number"
           }
         },
-        "title": "EffectConfig_pitchSpectrum",
+        "title": "EffectConfig_pitch_spectrum",
         "type": "object"
       },
       "EffectConfig_pixels": {
@@ -17090,7 +17090,7 @@
         "title": "EffectConfig_scroll_plus",
         "type": "object"
       },
-      "EffectConfig_singleColor": {
+      "EffectConfig_single_color": {
         "properties": {
           "advanced": {
             "anyOf": [
@@ -17180,7 +17180,7 @@
             "type": "number"
           }
         },
-        "title": "EffectConfig_singleColor",
+        "title": "EffectConfig_single_color",
         "type": "object"
       },
       "EffectConfig_smoke2d": {
@@ -18898,7 +18898,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_multiBar",
+                "$ref": "#/components/schemas/EffectConfig_multi_bar",
                 "unevaluatedProperties": false
               },
               {
@@ -18910,7 +18910,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_pitchSpectrum",
+                "$ref": "#/components/schemas/EffectConfig_pitch_spectrum",
                 "unevaluatedProperties": false
               },
               {
@@ -18970,7 +18970,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_singleColor",
+                "$ref": "#/components/schemas/EffectConfig_single_color",
                 "unevaluatedProperties": false
               },
               {
@@ -19192,7 +19192,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_multiBar",
+                "$ref": "#/components/schemas/EffectConfig_multi_bar",
                 "unevaluatedProperties": false
               },
               {
@@ -19204,7 +19204,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_pitchSpectrum",
+                "$ref": "#/components/schemas/EffectConfig_pitch_spectrum",
                 "unevaluatedProperties": false
               },
               {
@@ -19264,7 +19264,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_singleColor",
+                "$ref": "#/components/schemas/EffectConfig_single_color",
                 "unevaluatedProperties": false
               },
               {
@@ -19563,7 +19563,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_multiBar",
+                "$ref": "#/components/schemas/EffectConfig_multi_bar",
                 "unevaluatedProperties": false
               },
               {
@@ -19575,7 +19575,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_pitchSpectrum",
+                "$ref": "#/components/schemas/EffectConfig_pitch_spectrum",
                 "unevaluatedProperties": false
               },
               {
@@ -19635,7 +19635,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_singleColor",
+                "$ref": "#/components/schemas/EffectConfig_single_color",
                 "unevaluatedProperties": false
               },
               {
@@ -21196,12 +21196,12 @@
         "title": "EffectState_metro",
         "type": "object"
       },
-      "EffectState_multiBar": {
+      "EffectState_multi_bar": {
         "properties": {
           "config": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/EffectConfig_multiBar"
+                "$ref": "#/components/schemas/EffectConfig_multi_bar"
               }
             ],
             "required": [
@@ -21223,7 +21223,7 @@
             "type": "object"
           },
           "type": {
-            "const": "multiBar",
+            "const": "multi_bar",
             "title": "Type",
             "type": "string"
           }
@@ -21232,7 +21232,7 @@
           "type",
           "config"
         ],
-        "title": "EffectState_multiBar",
+        "title": "EffectState_multi_bar",
         "type": "object"
       },
       "EffectState_noise2d": {
@@ -21345,12 +21345,12 @@
         "title": "EffectState_number",
         "type": "object"
       },
-      "EffectState_pitchSpectrum": {
+      "EffectState_pitch_spectrum": {
         "properties": {
           "config": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/EffectConfig_pitchSpectrum"
+                "$ref": "#/components/schemas/EffectConfig_pitch_spectrum"
               }
             ],
             "required": [
@@ -21371,7 +21371,7 @@
             "type": "object"
           },
           "type": {
-            "const": "pitchSpectrum",
+            "const": "pitch_spectrum",
             "title": "Type",
             "type": "string"
           }
@@ -21380,7 +21380,7 @@
           "type",
           "config"
         ],
-        "title": "EffectState_pitchSpectrum",
+        "title": "EffectState_pitch_spectrum",
         "type": "object"
       },
       "EffectState_pixels": {
@@ -21981,12 +21981,12 @@
         "title": "EffectState_scroll_plus",
         "type": "object"
       },
-      "EffectState_singleColor": {
+      "EffectState_single_color": {
         "properties": {
           "config": {
             "allOf": [
               {
-                "$ref": "#/components/schemas/EffectConfig_singleColor"
+                "$ref": "#/components/schemas/EffectConfig_single_color"
               }
             ],
             "required": [
@@ -22006,7 +22006,7 @@
             "type": "object"
           },
           "type": {
-            "const": "singleColor",
+            "const": "single_color",
             "title": "Type",
             "type": "string"
           }
@@ -22015,7 +22015,7 @@
           "type",
           "config"
         ],
-        "title": "EffectState_singleColor",
+        "title": "EffectState_single_color",
         "type": "object"
       },
       "EffectState_smoke2d": {
@@ -26785,10 +26785,10 @@
                 "melt": "#/components/schemas/EffectState_melt",
                 "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                 "metro": "#/components/schemas/EffectState_metro",
-                "multiBar": "#/components/schemas/EffectState_multiBar",
+                "multi_bar": "#/components/schemas/EffectState_multi_bar",
                 "noise2d": "#/components/schemas/EffectState_noise2d",
                 "number": "#/components/schemas/EffectState_number",
-                "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                 "pixels": "#/components/schemas/EffectState_pixels",
                 "plasma2d": "#/components/schemas/EffectState_plasma2d",
                 "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -26803,7 +26803,7 @@
                 "scan_multi": "#/components/schemas/EffectState_scan_multi",
                 "scroll": "#/components/schemas/EffectState_scroll",
                 "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                "singleColor": "#/components/schemas/EffectState_singleColor",
+                "single_color": "#/components/schemas/EffectState_single_color",
                 "smoke2d": "#/components/schemas/EffectState_smoke2d",
                 "soap2d": "#/components/schemas/EffectState_soap2d",
                 "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -26928,7 +26928,7 @@
                 "$ref": "#/components/schemas/EffectState_metro"
               },
               {
-                "$ref": "#/components/schemas/EffectState_multiBar"
+                "$ref": "#/components/schemas/EffectState_multi_bar"
               },
               {
                 "$ref": "#/components/schemas/EffectState_noise2d"
@@ -26937,7 +26937,7 @@
                 "$ref": "#/components/schemas/EffectState_number"
               },
               {
-                "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                "$ref": "#/components/schemas/EffectState_pitch_spectrum"
               },
               {
                 "$ref": "#/components/schemas/EffectState_pixels"
@@ -26982,7 +26982,7 @@
                 "$ref": "#/components/schemas/EffectState_scroll_plus"
               },
               {
-                "$ref": "#/components/schemas/EffectState_singleColor"
+                "$ref": "#/components/schemas/EffectState_single_color"
               },
               {
                 "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -27189,7 +27189,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_multiBar",
+                "$ref": "#/components/schemas/EffectConfig_multi_bar",
                 "unevaluatedProperties": false
               },
               {
@@ -27201,7 +27201,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_pitchSpectrum",
+                "$ref": "#/components/schemas/EffectConfig_pitch_spectrum",
                 "unevaluatedProperties": false
               },
               {
@@ -27261,7 +27261,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_singleColor",
+                "$ref": "#/components/schemas/EffectConfig_single_color",
                 "unevaluatedProperties": false
               },
               {
@@ -28371,7 +28371,7 @@
               {
                 "allOf": [
                   {
-                    "$ref": "#/components/schemas/EffectConfig_multiBar",
+                    "$ref": "#/components/schemas/EffectConfig_multi_bar",
                     "unevaluatedProperties": false
                   }
                 ],
@@ -28478,7 +28478,7 @@
               {
                 "allOf": [
                   {
-                    "$ref": "#/components/schemas/EffectConfig_pitchSpectrum",
+                    "$ref": "#/components/schemas/EffectConfig_pitch_spectrum",
                     "unevaluatedProperties": false
                   }
                 ],
@@ -28904,7 +28904,7 @@
               {
                 "allOf": [
                   {
-                    "$ref": "#/components/schemas/EffectConfig_singleColor",
+                    "$ref": "#/components/schemas/EffectConfig_single_color",
                     "unevaluatedProperties": false
                   }
                 ],
@@ -29414,7 +29414,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_multiBar",
+                "$ref": "#/components/schemas/EffectConfig_multi_bar",
                 "unevaluatedProperties": false
               },
               {
@@ -29426,7 +29426,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_pitchSpectrum",
+                "$ref": "#/components/schemas/EffectConfig_pitch_spectrum",
                 "unevaluatedProperties": false
               },
               {
@@ -29486,7 +29486,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_singleColor",
+                "$ref": "#/components/schemas/EffectConfig_single_color",
                 "unevaluatedProperties": false
               },
               {
@@ -30180,10 +30180,10 @@
                     "melt": "#/components/schemas/EffectState_melt",
                     "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                     "metro": "#/components/schemas/EffectState_metro",
-                    "multiBar": "#/components/schemas/EffectState_multiBar",
+                    "multi_bar": "#/components/schemas/EffectState_multi_bar",
                     "noise2d": "#/components/schemas/EffectState_noise2d",
                     "number": "#/components/schemas/EffectState_number",
-                    "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                    "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                     "pixels": "#/components/schemas/EffectState_pixels",
                     "plasma2d": "#/components/schemas/EffectState_plasma2d",
                     "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -30198,7 +30198,7 @@
                     "scan_multi": "#/components/schemas/EffectState_scan_multi",
                     "scroll": "#/components/schemas/EffectState_scroll",
                     "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                    "singleColor": "#/components/schemas/EffectState_singleColor",
+                    "single_color": "#/components/schemas/EffectState_single_color",
                     "smoke2d": "#/components/schemas/EffectState_smoke2d",
                     "soap2d": "#/components/schemas/EffectState_soap2d",
                     "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -30323,7 +30323,7 @@
                     "$ref": "#/components/schemas/EffectState_metro"
                   },
                   {
-                    "$ref": "#/components/schemas/EffectState_multiBar"
+                    "$ref": "#/components/schemas/EffectState_multi_bar"
                   },
                   {
                     "$ref": "#/components/schemas/EffectState_noise2d"
@@ -30332,7 +30332,7 @@
                     "$ref": "#/components/schemas/EffectState_number"
                   },
                   {
-                    "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                    "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                   },
                   {
                     "$ref": "#/components/schemas/EffectState_pixels"
@@ -30377,7 +30377,7 @@
                     "$ref": "#/components/schemas/EffectState_scroll_plus"
                   },
                   {
-                    "$ref": "#/components/schemas/EffectState_singleColor"
+                    "$ref": "#/components/schemas/EffectState_single_color"
                   },
                   {
                     "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -31254,7 +31254,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_multiBar",
+                "$ref": "#/components/schemas/EffectConfig_multi_bar",
                 "unevaluatedProperties": false
               },
               {
@@ -31266,7 +31266,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_pitchSpectrum",
+                "$ref": "#/components/schemas/EffectConfig_pitch_spectrum",
                 "unevaluatedProperties": false
               },
               {
@@ -31326,7 +31326,7 @@
                 "unevaluatedProperties": false
               },
               {
-                "$ref": "#/components/schemas/EffectConfig_singleColor",
+                "$ref": "#/components/schemas/EffectConfig_single_color",
                 "unevaluatedProperties": false
               },
               {
@@ -33016,10 +33016,10 @@
                     "melt": "#/components/schemas/EffectState_melt",
                     "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                     "metro": "#/components/schemas/EffectState_metro",
-                    "multiBar": "#/components/schemas/EffectState_multiBar",
+                    "multi_bar": "#/components/schemas/EffectState_multi_bar",
                     "noise2d": "#/components/schemas/EffectState_noise2d",
                     "number": "#/components/schemas/EffectState_number",
-                    "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                    "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                     "pixels": "#/components/schemas/EffectState_pixels",
                     "plasma2d": "#/components/schemas/EffectState_plasma2d",
                     "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -33034,7 +33034,7 @@
                     "scan_multi": "#/components/schemas/EffectState_scan_multi",
                     "scroll": "#/components/schemas/EffectState_scroll",
                     "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                    "singleColor": "#/components/schemas/EffectState_singleColor",
+                    "single_color": "#/components/schemas/EffectState_single_color",
                     "smoke2d": "#/components/schemas/EffectState_smoke2d",
                     "soap2d": "#/components/schemas/EffectState_soap2d",
                     "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -33159,7 +33159,7 @@
                     "$ref": "#/components/schemas/EffectState_metro"
                   },
                   {
-                    "$ref": "#/components/schemas/EffectState_multiBar"
+                    "$ref": "#/components/schemas/EffectState_multi_bar"
                   },
                   {
                     "$ref": "#/components/schemas/EffectState_noise2d"
@@ -33168,7 +33168,7 @@
                     "$ref": "#/components/schemas/EffectState_number"
                   },
                   {
-                    "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                    "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                   },
                   {
                     "$ref": "#/components/schemas/EffectState_pixels"
@@ -33213,7 +33213,7 @@
                     "$ref": "#/components/schemas/EffectState_scroll_plus"
                   },
                   {
-                    "$ref": "#/components/schemas/EffectState_singleColor"
+                    "$ref": "#/components/schemas/EffectState_single_color"
                   },
                   {
                     "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -33836,10 +33836,10 @@
                 "melt": "#/components/schemas/EffectState_melt",
                 "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                 "metro": "#/components/schemas/EffectState_metro",
-                "multiBar": "#/components/schemas/EffectState_multiBar",
+                "multi_bar": "#/components/schemas/EffectState_multi_bar",
                 "noise2d": "#/components/schemas/EffectState_noise2d",
                 "number": "#/components/schemas/EffectState_number",
-                "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                 "pixels": "#/components/schemas/EffectState_pixels",
                 "plasma2d": "#/components/schemas/EffectState_plasma2d",
                 "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -33854,7 +33854,7 @@
                 "scan_multi": "#/components/schemas/EffectState_scan_multi",
                 "scroll": "#/components/schemas/EffectState_scroll",
                 "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                "singleColor": "#/components/schemas/EffectState_singleColor",
+                "single_color": "#/components/schemas/EffectState_single_color",
                 "smoke2d": "#/components/schemas/EffectState_smoke2d",
                 "soap2d": "#/components/schemas/EffectState_soap2d",
                 "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -33979,7 +33979,7 @@
                 "$ref": "#/components/schemas/EffectState_metro"
               },
               {
-                "$ref": "#/components/schemas/EffectState_multiBar"
+                "$ref": "#/components/schemas/EffectState_multi_bar"
               },
               {
                 "$ref": "#/components/schemas/EffectState_noise2d"
@@ -33988,7 +33988,7 @@
                 "$ref": "#/components/schemas/EffectState_number"
               },
               {
-                "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                "$ref": "#/components/schemas/EffectState_pitch_spectrum"
               },
               {
                 "$ref": "#/components/schemas/EffectState_pixels"
@@ -34033,7 +34033,7 @@
                 "$ref": "#/components/schemas/EffectState_scroll_plus"
               },
               {
-                "$ref": "#/components/schemas/EffectState_singleColor"
+                "$ref": "#/components/schemas/EffectState_single_color"
               },
               {
                 "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -47013,10 +47013,10 @@
                           "melt": "#/components/schemas/EffectState_melt",
                           "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                           "metro": "#/components/schemas/EffectState_metro",
-                          "multiBar": "#/components/schemas/EffectState_multiBar",
+                          "multi_bar": "#/components/schemas/EffectState_multi_bar",
                           "noise2d": "#/components/schemas/EffectState_noise2d",
                           "number": "#/components/schemas/EffectState_number",
-                          "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                          "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                           "pixels": "#/components/schemas/EffectState_pixels",
                           "plasma2d": "#/components/schemas/EffectState_plasma2d",
                           "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -47031,7 +47031,7 @@
                           "scan_multi": "#/components/schemas/EffectState_scan_multi",
                           "scroll": "#/components/schemas/EffectState_scroll",
                           "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                          "singleColor": "#/components/schemas/EffectState_singleColor",
+                          "single_color": "#/components/schemas/EffectState_single_color",
                           "smoke2d": "#/components/schemas/EffectState_smoke2d",
                           "soap2d": "#/components/schemas/EffectState_soap2d",
                           "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -47156,7 +47156,7 @@
                           "$ref": "#/components/schemas/EffectState_metro"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_multiBar"
+                          "$ref": "#/components/schemas/EffectState_multi_bar"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_noise2d"
@@ -47165,7 +47165,7 @@
                           "$ref": "#/components/schemas/EffectState_number"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                          "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_pixels"
@@ -47210,7 +47210,7 @@
                           "$ref": "#/components/schemas/EffectState_scroll_plus"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_singleColor"
+                          "$ref": "#/components/schemas/EffectState_single_color"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -47853,10 +47853,10 @@
                           "melt": "#/components/schemas/EffectState_melt",
                           "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                           "metro": "#/components/schemas/EffectState_metro",
-                          "multiBar": "#/components/schemas/EffectState_multiBar",
+                          "multi_bar": "#/components/schemas/EffectState_multi_bar",
                           "noise2d": "#/components/schemas/EffectState_noise2d",
                           "number": "#/components/schemas/EffectState_number",
-                          "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                          "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                           "pixels": "#/components/schemas/EffectState_pixels",
                           "plasma2d": "#/components/schemas/EffectState_plasma2d",
                           "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -47871,7 +47871,7 @@
                           "scan_multi": "#/components/schemas/EffectState_scan_multi",
                           "scroll": "#/components/schemas/EffectState_scroll",
                           "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                          "singleColor": "#/components/schemas/EffectState_singleColor",
+                          "single_color": "#/components/schemas/EffectState_single_color",
                           "smoke2d": "#/components/schemas/EffectState_smoke2d",
                           "soap2d": "#/components/schemas/EffectState_soap2d",
                           "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -47996,7 +47996,7 @@
                           "$ref": "#/components/schemas/EffectState_metro"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_multiBar"
+                          "$ref": "#/components/schemas/EffectState_multi_bar"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_noise2d"
@@ -48005,7 +48005,7 @@
                           "$ref": "#/components/schemas/EffectState_number"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                          "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_pixels"
@@ -48050,7 +48050,7 @@
                           "$ref": "#/components/schemas/EffectState_scroll_plus"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_singleColor"
+                          "$ref": "#/components/schemas/EffectState_single_color"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -48215,10 +48215,10 @@
                           "melt": "#/components/schemas/EffectState_melt",
                           "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                           "metro": "#/components/schemas/EffectState_metro",
-                          "multiBar": "#/components/schemas/EffectState_multiBar",
+                          "multi_bar": "#/components/schemas/EffectState_multi_bar",
                           "noise2d": "#/components/schemas/EffectState_noise2d",
                           "number": "#/components/schemas/EffectState_number",
-                          "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                          "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                           "pixels": "#/components/schemas/EffectState_pixels",
                           "plasma2d": "#/components/schemas/EffectState_plasma2d",
                           "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -48233,7 +48233,7 @@
                           "scan_multi": "#/components/schemas/EffectState_scan_multi",
                           "scroll": "#/components/schemas/EffectState_scroll",
                           "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                          "singleColor": "#/components/schemas/EffectState_singleColor",
+                          "single_color": "#/components/schemas/EffectState_single_color",
                           "smoke2d": "#/components/schemas/EffectState_smoke2d",
                           "soap2d": "#/components/schemas/EffectState_soap2d",
                           "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -48358,7 +48358,7 @@
                           "$ref": "#/components/schemas/EffectState_metro"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_multiBar"
+                          "$ref": "#/components/schemas/EffectState_multi_bar"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_noise2d"
@@ -48367,7 +48367,7 @@
                           "$ref": "#/components/schemas/EffectState_number"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                          "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_pixels"
@@ -48412,7 +48412,7 @@
                           "$ref": "#/components/schemas/EffectState_scroll_plus"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_singleColor"
+                          "$ref": "#/components/schemas/EffectState_single_color"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -48614,10 +48614,10 @@
                           "melt": "#/components/schemas/EffectState_melt",
                           "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                           "metro": "#/components/schemas/EffectState_metro",
-                          "multiBar": "#/components/schemas/EffectState_multiBar",
+                          "multi_bar": "#/components/schemas/EffectState_multi_bar",
                           "noise2d": "#/components/schemas/EffectState_noise2d",
                           "number": "#/components/schemas/EffectState_number",
-                          "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                          "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                           "pixels": "#/components/schemas/EffectState_pixels",
                           "plasma2d": "#/components/schemas/EffectState_plasma2d",
                           "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -48632,7 +48632,7 @@
                           "scan_multi": "#/components/schemas/EffectState_scan_multi",
                           "scroll": "#/components/schemas/EffectState_scroll",
                           "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                          "singleColor": "#/components/schemas/EffectState_singleColor",
+                          "single_color": "#/components/schemas/EffectState_single_color",
                           "smoke2d": "#/components/schemas/EffectState_smoke2d",
                           "soap2d": "#/components/schemas/EffectState_soap2d",
                           "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -48757,7 +48757,7 @@
                           "$ref": "#/components/schemas/EffectState_metro"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_multiBar"
+                          "$ref": "#/components/schemas/EffectState_multi_bar"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_noise2d"
@@ -48766,7 +48766,7 @@
                           "$ref": "#/components/schemas/EffectState_number"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                          "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_pixels"
@@ -48811,7 +48811,7 @@
                           "$ref": "#/components/schemas/EffectState_scroll_plus"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_singleColor"
+                          "$ref": "#/components/schemas/EffectState_single_color"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -49004,10 +49004,10 @@
                           "melt": "#/components/schemas/EffectState_melt",
                           "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                           "metro": "#/components/schemas/EffectState_metro",
-                          "multiBar": "#/components/schemas/EffectState_multiBar",
+                          "multi_bar": "#/components/schemas/EffectState_multi_bar",
                           "noise2d": "#/components/schemas/EffectState_noise2d",
                           "number": "#/components/schemas/EffectState_number",
-                          "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                          "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                           "pixels": "#/components/schemas/EffectState_pixels",
                           "plasma2d": "#/components/schemas/EffectState_plasma2d",
                           "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -49022,7 +49022,7 @@
                           "scan_multi": "#/components/schemas/EffectState_scan_multi",
                           "scroll": "#/components/schemas/EffectState_scroll",
                           "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                          "singleColor": "#/components/schemas/EffectState_singleColor",
+                          "single_color": "#/components/schemas/EffectState_single_color",
                           "smoke2d": "#/components/schemas/EffectState_smoke2d",
                           "soap2d": "#/components/schemas/EffectState_soap2d",
                           "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -49147,7 +49147,7 @@
                           "$ref": "#/components/schemas/EffectState_metro"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_multiBar"
+                          "$ref": "#/components/schemas/EffectState_multi_bar"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_noise2d"
@@ -49156,7 +49156,7 @@
                           "$ref": "#/components/schemas/EffectState_number"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                          "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_pixels"
@@ -49201,7 +49201,7 @@
                           "$ref": "#/components/schemas/EffectState_scroll_plus"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_singleColor"
+                          "$ref": "#/components/schemas/EffectState_single_color"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -49375,10 +49375,10 @@
                           "melt": "#/components/schemas/EffectState_melt",
                           "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                           "metro": "#/components/schemas/EffectState_metro",
-                          "multiBar": "#/components/schemas/EffectState_multiBar",
+                          "multi_bar": "#/components/schemas/EffectState_multi_bar",
                           "noise2d": "#/components/schemas/EffectState_noise2d",
                           "number": "#/components/schemas/EffectState_number",
-                          "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                          "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                           "pixels": "#/components/schemas/EffectState_pixels",
                           "plasma2d": "#/components/schemas/EffectState_plasma2d",
                           "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -49393,7 +49393,7 @@
                           "scan_multi": "#/components/schemas/EffectState_scan_multi",
                           "scroll": "#/components/schemas/EffectState_scroll",
                           "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                          "singleColor": "#/components/schemas/EffectState_singleColor",
+                          "single_color": "#/components/schemas/EffectState_single_color",
                           "smoke2d": "#/components/schemas/EffectState_smoke2d",
                           "soap2d": "#/components/schemas/EffectState_soap2d",
                           "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -49518,7 +49518,7 @@
                           "$ref": "#/components/schemas/EffectState_metro"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_multiBar"
+                          "$ref": "#/components/schemas/EffectState_multi_bar"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_noise2d"
@@ -49527,7 +49527,7 @@
                           "$ref": "#/components/schemas/EffectState_number"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                          "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_pixels"
@@ -49572,7 +49572,7 @@
                           "$ref": "#/components/schemas/EffectState_scroll_plus"
                         },
                         {
-                          "$ref": "#/components/schemas/EffectState_singleColor"
+                          "$ref": "#/components/schemas/EffectState_single_color"
                         },
                         {
                           "$ref": "#/components/schemas/EffectState_smoke2d"
@@ -49746,10 +49746,10 @@
                             "melt": "#/components/schemas/EffectState_melt",
                             "melt_and_sparkle": "#/components/schemas/EffectState_melt_and_sparkle",
                             "metro": "#/components/schemas/EffectState_metro",
-                            "multiBar": "#/components/schemas/EffectState_multiBar",
+                            "multi_bar": "#/components/schemas/EffectState_multi_bar",
                             "noise2d": "#/components/schemas/EffectState_noise2d",
                             "number": "#/components/schemas/EffectState_number",
-                            "pitchSpectrum": "#/components/schemas/EffectState_pitchSpectrum",
+                            "pitch_spectrum": "#/components/schemas/EffectState_pitch_spectrum",
                             "pixels": "#/components/schemas/EffectState_pixels",
                             "plasma2d": "#/components/schemas/EffectState_plasma2d",
                             "plasmawled": "#/components/schemas/EffectState_plasmawled",
@@ -49764,7 +49764,7 @@
                             "scan_multi": "#/components/schemas/EffectState_scan_multi",
                             "scroll": "#/components/schemas/EffectState_scroll",
                             "scroll_plus": "#/components/schemas/EffectState_scroll_plus",
-                            "singleColor": "#/components/schemas/EffectState_singleColor",
+                            "single_color": "#/components/schemas/EffectState_single_color",
                             "smoke2d": "#/components/schemas/EffectState_smoke2d",
                             "soap2d": "#/components/schemas/EffectState_soap2d",
                             "spectrum": "#/components/schemas/EffectState_spectrum",
@@ -49889,7 +49889,7 @@
                             "$ref": "#/components/schemas/EffectState_metro"
                           },
                           {
-                            "$ref": "#/components/schemas/EffectState_multiBar"
+                            "$ref": "#/components/schemas/EffectState_multi_bar"
                           },
                           {
                             "$ref": "#/components/schemas/EffectState_noise2d"
@@ -49898,7 +49898,7 @@
                             "$ref": "#/components/schemas/EffectState_number"
                           },
                           {
-                            "$ref": "#/components/schemas/EffectState_pitchSpectrum"
+                            "$ref": "#/components/schemas/EffectState_pitch_spectrum"
                           },
                           {
                             "$ref": "#/components/schemas/EffectState_pixels"
@@ -49943,7 +49943,7 @@
                             "$ref": "#/components/schemas/EffectState_scroll_plus"
                           },
                           {
-                            "$ref": "#/components/schemas/EffectState_singleColor"
+                            "$ref": "#/components/schemas/EffectState_single_color"
                           },
                           {
                             "$ref": "#/components/schemas/EffectState_smoke2d"

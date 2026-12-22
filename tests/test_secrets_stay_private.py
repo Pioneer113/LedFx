@@ -44,7 +44,7 @@ from ledfx.configuration.store import ConfigStore
 from ledfx.core import LedFxCore
 from ledfx.devices import Device, NetworkedDevice
 from ledfx.devices.nanoleaf import NanoleafDevice, put_tcp_frame
-from ledfx.effects.singleColor import SingleColorEffect
+from ledfx.effects.single_color import SingleColorEffect
 from ledfx.integrations import Integration
 from ledfx.log_queue import LogQueue
 from ledfx.sentry_config import setup_sentry
