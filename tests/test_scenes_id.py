@@ -1,4 +1,5 @@
 import json
+from collections.abc import Mapping
 
 import pytest
 
@@ -33,6 +34,14 @@ class _DummyEffectClass:
 class _DummyEffectRegistry:
     def types(self):
         return ["bars"]
+
+    def knows(self, type_id: str) -> bool:
+        return type_id in self.types()
+
+    def fitting(
+        self, _type_id: str, settings: Mapping[str, object]
+    ) -> Mapping[str, object]:
+        return settings
 
     def get_class(self, _effect_id):
         return _DummyEffectClass

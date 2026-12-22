@@ -30,6 +30,7 @@ def test_the_prefixes_never_change() -> None:
         "COLOR": "col",
         "GRADIENT": "grd",
         "DMX_MAPPING": "dmx",
+        "SAVED_EFFECT": "eff",
     }
 
 

@@ -36,6 +36,7 @@ class IdKind(StrEnum):
     COLOR = "col"
     GRADIENT = "grd"
     DMX_MAPPING = "dmx"
+    SAVED_EFFECT = "eff"
 
 
 def id_pattern(kind: IdKind) -> str:

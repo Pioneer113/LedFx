@@ -37,7 +37,13 @@ DRAFT = "https://json-schema.org/draft/2020-12/schema"
 # when the input is plugged in again. preview_max_fps is for v2's previews. Each
 # shows only its own.
 V1_ONLY_SETTINGS = ("audio_device",)
-V2_ONLY_SETTINGS = ("audio_device_id", "preview_max_fps")
+# Saved effects came with v2: their setting, and its type among the "$defs".
+V2_ONLY_SETTINGS = (
+    "audio_device_id",
+    "preview_max_fps",
+    "effect_definitions",
+    "EffectDefinition",
+)
 
 ConfigSection = Literal[
     "audio",
