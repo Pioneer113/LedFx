@@ -12,6 +12,7 @@ import pytest
 import ledfx.integrations.mqtt_hass as hass_module
 from ledfx.configuration.fields import VirtualIdStr
 from ledfx.configuration.models import Preset, Scene
+from ledfx.effect_builder.description import read_description
 from ledfx.integrations.mqtt_hass import MQTT_HASS
 from ledfx.scenes import SceneManager
 from ledfx.virtuals import Virtual
@@ -24,6 +25,8 @@ from tests.test_utilities.virtuals_core import (
 )
 
 BIRD = VirtualIdStr("dj bird")
+# An effect that draws nothing.
+NOTHING = read_description({"version": 1, "nodes": [], "output": None})
 
 
 @pytest.fixture
@@ -72,6 +75,28 @@ def test_an_effect_is_applied(ledfx: MagicMock, integration: MQTT_HASS) -> None:
     send(integration, "dj bird", {"state": "on", "effect": "rainbow"})
     assert running(ledfx, "dj bird") == "rainbow"
     assert ledfx.virtuals.get_or_raise(BIRD).active is True
+
+
+def test_a_saved_effect_is_chosen_by_its_name(
+    ledfx: MagicMock, integration: MQTT_HASS
+) -> None:
+    effect_id = ledfx.saved_effects.create('My "wave"', NOTHING).id
+    [name] = set(integration._effect_list()) - ledfx.effects.classes().keys()
+    # Home Assistant puts what is chosen into the command as it is.
+    command = json.loads('{"state": "on", "effect": "' + name + '"}')
+    send(integration, "dj bird", command)
+    assert running(ledfx, "dj bird") == effect_id
+
+
+def test_a_built_in_effect_wins_over_a_saved_one_of_that_name(
+    ledfx: MagicMock, integration: MQTT_HASS
+) -> None:
+    """Which a later LedFx can bring."""
+    effect_id = ledfx.saved_effects.create("Mine", NOTHING).id
+    ledfx.effects.get_class(effect_id).NAME = "rainbow"
+    assert integration._effect_list().count("rainbow") == 1
+    send(integration, "dj bird", {"state": "on", "effect": "rainbow"})
+    assert running(ledfx, "dj bird") == "rainbow"
 
 
 def test_home_assistants_off_switches_the_virtual_off(
