@@ -54,6 +54,9 @@ _LAZY = ConfigDict(extra="forbid", frozen=True, defer_build=True)
 
 MAX_SEGMENTS = 4096
 MAX_TARGETS = 1024
+# Settings that only v1 shows: LedFx chooses by itself how a virtual's segments
+# are sent.
+_NOT_IN_V2 = frozenset({"complex_segments"})
 
 if TYPE_CHECKING:
     VirtualConfig = StoredVirtualConfig
@@ -68,6 +71,7 @@ else:
             "center_offset": (Ge(-MAX_PIXEL), Le(MAX_PIXEL)),
             "rows": (Ge(1), Le(MAX_ROWS)),
         },
+        leave_out=_NOT_IN_V2,
     )
 
     class VirtualConfig(_VirtualConfigFields):
@@ -108,7 +112,9 @@ else:
 
 if not TYPE_CHECKING:
 
-    class VirtualConfigView(strict_variant(StoredVirtualConfig, "VirtualConfigView")):
+    class VirtualConfigView(
+        strict_variant(StoredVirtualConfig, "VirtualConfigView", leave_out=_NOT_IN_V2)
+    ):
         # What a response holds: strict and closed, without the request bounds,
         # so a config stored by v1 or an old file still validates. A response
         # has every setting, so the spec says that each is required.

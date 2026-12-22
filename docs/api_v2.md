@@ -596,6 +596,8 @@ Behaviour worth knowing:
   `body.audio.audio_device_id`. The input that is chosen already stays valid while
   it is unplugged, so a client can send back what it read. v1's index,
   `audio_device`, is not in v2.
+- A virtual's `config` has no `complex_segments` in v2. LedFx chooses by itself how
+  it sends the segments; v1 still shows the setting, which changes nothing.
 - An export names the secrets it leaves out in the device or integration they
   belong to: `"secrets_left_out": ["password"]`. An import puts such a secret back
   when LedFx still has it for the same id, type and address (`ip_address` and

@@ -237,6 +237,27 @@ async def test_patch_changes_only_what_is_sent(v2_client: Client) -> None:
     assert entry.config.max_brightness == 0.5
 
 
+async def test_complex_segments_is_not_in_v2(v2_client: Client) -> None:
+    """LedFx chooses that way itself. v1 still shows the setting, so a change
+    through v2 keeps what is stored."""
+    virtuals = core_of(v2_client).virtuals
+    bird = virtuals.get_or_raise(VirtualIdStr(IDS.bird))
+    virtuals.set_config(
+        bird.id, bird.config.model_copy(update={"complex_segments": True})
+    )
+
+    resp = await v2_client.patch(BIRD, json={"config": {"max_brightness": 0.5}})
+    assert resp.status == 200
+    assert "complex_segments" not in (await resp.json())["config"]
+    assert bird.entry is not None
+    assert bird.entry.config.complex_segments is True
+
+    config = {"complex_segments": False}
+    resp = await v2_client.patch(BIRD, json={"config": config})
+    problem = await expect_problem(resp, 422, "validation")
+    assert problem["errors"][0]["loc"] == ["body", "config", "complex_segments"]
+
+
 async def test_patch_segments_and_active(v2_client: Client) -> None:
     segments = [{"device_id": IDS.strip, "start": 0, "end": 24, "invert": True}]
     resp = await v2_client.patch(BIRD, json={"segments": segments, "active": False})
