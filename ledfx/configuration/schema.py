@@ -42,6 +42,7 @@ V2_ONLY_SETTINGS = (
     "preview_max_fps",
     "crash_reports",
     "check_for_updates",
+    "let_go",
 )
 
 ConfigSection = Literal[
