@@ -373,6 +373,7 @@ NOT_CALLED = frozenset(
         "POST /discovery/sendspin",  # it only searches
         "POST /discovery/wled",  # what it adds comes from DeviceManager.add()
         "DELETE /image-cache",  # the cache has no notice
+        "POST /jobs/{job_id}/cancel",  # it answers once the job has ended
         "POST /image-cache/refresh",  # the same
         "POST /notifications",  # it shows on LedFx's computer
         "POST /system/restart",  # every websocket ends
