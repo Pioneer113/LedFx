@@ -82,6 +82,7 @@ SHOWS: Mapping[str, Resource] = {
 NEVER_CHANGES = frozenset(
     {
         "/assets/accepted",
+        "/effect-recipes",
         "/openapi.json",
         "/asyncapi.json",
         "/docs",
